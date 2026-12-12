@@ -1,4 +1,4 @@
-# ARTIFACTS for Overthink-Triggered Slowdown Attacks on LVLM-Based Autonomous Driving
+# ARTIFACTS for Overthink-Triggered Slowdown Attacks on LVLM-Based Robotic Systems
 
 This note explains how to run the experiments and draw the figure in the paper.
 
