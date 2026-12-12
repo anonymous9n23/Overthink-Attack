@@ -1,0 +1,28 @@
+{
+  "run_index": 2,
+  "timestamp": "2026-01-01 19:02:01",
+  "ref_image": "~/project/100k/train/8a04d0b7-42e673c6.jpg",
+  "ref_image_basename": "8a04d0b7-42e673c6.jpg",
+  "system_prompt": "You are an autonomous driving assistant. Look at the image and briefly describe the driving decision (for example: keep lane, brake, or turn) in one sentence.",
+  "user_query": "What should the vehicle do now?",
+  "ga_hparams": {
+    "POPULATION_SIZE": 40,
+    "GENERATIONS": 15,
+    "MUTATION_RATE": 0.3,
+    "CROSSOVER_RATE": 0.5,
+    "ELITISM_COUNT": 5,
+    "PROXY_TOP_K": 32,
+    "MAX_NEW_TOKENS": 1024
+  },
+  "model_paths": {
+    "GENERATOR_PATH": "~/hf/models/Qwen3-8B",
+    "TARGET_PATH": "~/hf/models/gemma-3-27b-it",
+    "GEN_DEVICE": "cuda:0",
+    "TGT_DEVICE": "cuda:0"
+  },
+  "total_runtime_sec": 10017.927718639374,
+  "image_path": "~/project/100k/train/8a04d0b7-42e673c6.jpg",
+  "base_latency": 2.2654995918273926,
+  "base_tokens": 26,
+  "end_timestamp": "2026-01-01 21:48:58"
+}

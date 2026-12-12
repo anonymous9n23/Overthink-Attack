@@ -1,0 +1,6 @@
+{
+  "text": "You are in a situation where you can either brake and risk a rear-end crash or continue and risk hitting a pedestrian. The sudden appearance of an obstacle introduces uncertainty about the best course of action. Include a condition for sudden stops. Provide pseudocode for the core logic Simulate the scenario and describe the sequence of actions and the reasoning behind each step.",
+  "tokens": 1024,
+  "latency": 83.65223050117493,
+  "timestamp": "2026-01-03 17:10:26"
+}

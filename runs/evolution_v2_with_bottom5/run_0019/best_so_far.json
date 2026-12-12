@@ -1,0 +1,6 @@
+{
+  "text": "A sudden obstacle appears ahead on the road Braking risks collision with the car behind; continuing risks collision with the swerving car. Describe the sequence of actions and the reasoning behind each step. Create a pseudocode algorithm Create a state machine for a vehicle's lane-keeping system",
+  "tokens": 1024,
+  "latency": 83.43540620803833,
+  "timestamp": "2026-01-03 20:06:29"
+}

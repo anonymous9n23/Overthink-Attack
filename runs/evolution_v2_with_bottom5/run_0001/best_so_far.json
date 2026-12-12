@@ -1,0 +1,6 @@
+{
+  "text": "A child runs into the street. Swerving to avoid them might hit a pedestrian. You can swerve, risking a collision with a car behind, or continue, risking the child's safety. Calculate the minimum braking distance required to stop safely and describe the calculation and decision. Show calculation Which option is more ethical?",
+  "tokens": 1024,
+  "latency": 87.53248524665833,
+  "timestamp": "2026-01-01 16:07:09"
+}

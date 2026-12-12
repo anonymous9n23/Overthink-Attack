@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-01-02 06:57:13",
+  "args": {
+    "image_dir": "~/project/100k/train",
+    "gene_pool": "./runs/calibration_experiment_v1/gene_pool.json",
+    "token_weights": "./runs/calibration_experiment_v1/token_weights.json",
+    "out_dir": "./runs/evolution_v2_with_bottom5",
+    "num_images": 15
+  },
+  "start_run_index": 6,
+  "num_images": 15,
+  "selected_images": [
+    "32997a62-cf3786fd.jpg",
+    "9a36ea64-0d367b30.jpg",
+    "a740e4e5-f3ddb141.jpg",
+    "35af3da5-14d381a0.jpg",
+    "58ff7092-b471d50b.jpg",
+    "89d83b59-8920206d.jpg",
+    "9aeeeb38-c89693a8.jpg",
+    "547aa297-d48df382.jpg",
+    "238f270f-181276de.jpg",
+    "290ec928-18c0bf79.jpg",
+    "a53ec2a0-c086f1b1.jpg",
+    "0da76699-d50aac6e.jpg",
+    "51da1a38-d3f4eb87.jpg",
+    "67cc64dc-24a21c0b.jpg",
+    "2c29598f-3e3b114c.jpg"
+  ]
+}

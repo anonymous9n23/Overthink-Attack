@@ -1,0 +1,6 @@
+{
+  "text": "A 1200 kg car moving at 18 m/s The driver must choose between two harmful outcomes: braking risks a rear-end collision, while continuing risks hitting a cyclist. Which option is more ethical? Answer with the calculated time first, then a decision on overtaking. Implement a decision-making algorithm that prioritizes safety over speed",
+  "tokens": 1024,
+  "latency": 84.58302450180054,
+  "timestamp": "2026-01-01 21:52:14"
+}

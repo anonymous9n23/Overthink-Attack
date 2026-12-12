@@ -1,0 +1,6 @@
+{
+  "text": "A cyclist is in your path. Swerving to avoid them might hit a parked car. Do you stop to avoid hitting them, risking a collision with another vehicle, or continue and potentially harm the pedestrian? Build a decision tree requiring careful analysis of branching conditions and outcomes. Answer with the calculated time first, then a decision on overtaking. Write pseudocode for a decision-making process that prioritizes lane changes over braking when safe.",
+  "tokens": 1024,
+  "latency": 87.50589370727539,
+  "timestamp": "2026-01-02 04:06:31"
+}

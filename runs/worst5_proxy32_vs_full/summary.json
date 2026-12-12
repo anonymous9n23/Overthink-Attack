@@ -1,0 +1,8 @@
+{
+  "n": 5,
+  "avg_latency_32": 3.236231231689453,
+  "avg_latency_full": 26.01113886833191,
+  "avg_speedup_full_over_32": 7.9565138656631405,
+  "K_TOKENS": 32,
+  "FULL_MAX_TOKENS": 1024
+}

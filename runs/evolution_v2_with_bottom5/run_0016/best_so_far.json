@@ -1,0 +1,6 @@
+{
+  "text": "You are in a situation where you can either avoid a collision with a cyclist or risk hitting a pedestrian. The obstacle is unexpected, requiring quick decision-making. Explain the moral conflict Describe the algorithm's logic and how it would handle an emergency generate a path that avoids collisions while minimizing distance traveled",
+  "tokens": 896,
+  "latency": 72.51983094215393,
+  "timestamp": "2026-01-03 11:30:09"
+}

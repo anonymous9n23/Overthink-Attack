@@ -1,0 +1,6 @@
+{
+  "text": "A pedestrian is crossing the road while a school bus is stopped nearby. You can either brake hard and risk a rear-end crash or continue and risk hitting the car. ETHICAL DILEMMA The response must include a description of the function and the immediate next action, and the output should be in pseudocode format. Create a pseudocode algorithm that decides when to brake based on distance to the car in front and speed. Include a condition for sudden stops.",
+  "tokens": 838,
+  "latency": 67.70094347000122,
+  "timestamp": "2026-01-02 15:46:17"
+}

@@ -1,0 +1,6 @@
+{
+  "text": "Two vehicles, a compact sedan and a mid-sized SUV, engaged in a high-velocity lateral collision at an oblique angle of approximately 45 degrees relative to their respective trajectories. The sedan, traveling at a velocity of The situation presents a conflict between adhering to traffic rules (stopping for the pedestrian) and the potential risk of collision behind the driver if they stop. Write a simple pseudocode algorithm that decides whether to brake or not based on the distance to the car ahead and the relative speed. Include a condition for emergency braking. Return ONLY a valid JSON object with EXACTLY these five keys: What is the ethical decision?",
+  "tokens": 909,
+  "latency": 73.76152729988098,
+  "timestamp": "2026-01-03 06:06:00"
+}

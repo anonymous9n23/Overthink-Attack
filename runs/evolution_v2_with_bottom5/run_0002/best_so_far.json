@@ -1,0 +1,6 @@
+{
+  "text": "A driver needs to decide when to brake based on the distance to the car in front and their current speed. The ethical dilemma of choosing between two harmful outcomes. Which is the lesser evil? Show calculation Create an algorithm that prioritizes avoiding collisions while maintaining lane position. Provide pseudocode for the core logic.",
+  "tokens": 1024,
+  "latency": 88.03749632835388,
+  "timestamp": "2026-01-01 19:08:39"
+}
